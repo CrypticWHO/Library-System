@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+*.o
+*.exe
+library
+
+# Code::Blocks user files
+*.depend
+*.layout
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
